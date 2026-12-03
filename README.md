@@ -2,7 +2,7 @@
 
 **Software Engineer · Backend & Software Architecture · Expanding into AI Engineering and Agentic Systems**
 
-Loja, Ecuador · Software Engineer at [DIGO SAS](https://github.com/DIGOAI) since August 2023
+Loja, Ecuador · Software Engineer at [DIGO SAS](https://github.com/DIGOAI) since August 2023 · [Portfolio](https://xavy26.github.io/) ([ES](https://xavy26.github.io/) / [EN](https://xavy26.github.io/en/))
 
 ---
 
@@ -90,6 +90,7 @@ Backend services in NestJS and Node.js, Flutter applications, deployment on Digi
 
 ## Contact
 
+- Portfolio: [xavy26.github.io](https://xavy26.github.io/) (experience and projects, Spanish and English)
 - LinkedIn: [luis-paredes-cuenca](https://www.linkedin.com/in/luis-paredes-cuenca/)
 - GitHub: [@xavy26](https://github.com/xavy26)
 - Open an issue on any of the public repositories above.

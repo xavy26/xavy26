@@ -90,6 +90,7 @@ Backend services in NestJS and Node.js, Flutter applications, deployment on Digi
 
 ## Contact
 
+- LinkedIn: [luis-paredes-cuenca](https://www.linkedin.com/in/luis-paredes-cuenca/)
 - GitHub: [@xavy26](https://github.com/xavy26)
 - Open an issue on any of the public repositories above.
 

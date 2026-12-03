@@ -39,7 +39,7 @@ I am now building a second specialization in **AI engineering**, with a focus on
 
 ### Piatti: multi-tenant restaurant management platform *(company product, private repositories)*
 
-Piatti is a point-of-sale and operations platform for restaurants, built at DIGO. The code is proprietary, so this is a high-level description of the architecture and of my part in it.
+Piatti is a point-of-sale and operations platform for restaurants, built at DIGO. The code is proprietary, so this is a high-level description of the architecture and of my part in it. A longer write-up is in [`piatti-case-study`](https://github.com/xavy26/piatti-case-study).
 
 ```mermaid
 flowchart LR
